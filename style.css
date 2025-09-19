@@ -1,0 +1,224 @@
+/* RESET */
+ {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  /* Imagem de fundo responsiva */
+  background-image: url("fundo.png");   /* coloque o nome/caminho da sua imagem */
+  background-size: cover;               /* cobre toda a tela */
+  background-position: center;          /* centraliza */
+  background-repeat: no-repeat;         /* não repete */
+  background-attachment: fixed;         /* fundo fixo mesmo rolando */
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding: 10px 20px;
+  background: #003f80;
+}
+
+header img {
+  width: 60px;
+  height: 60px;
+}
+
+header nav {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+header nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+/* BOTÃO MENU MOBILE */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* --- Responsivo --- */
+@media (max-width: 768px) {
+  nav {
+    display: none; /* esconde o menu no celular */
+    flex-direction: column;
+    background: #00b3b34d;
+    position: absolute;s
+    top: 60px;
+    right: 15px;
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  nav.show {
+    display: flex; /* mostra o menu quando clica no botão */
+  }
+
+  .menu-toggle {
+    display: block; /* mostra o botão ☰ só no celular */
+  }
+}
+
+
+/*pesquisa*/
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+#search-input {
+  padding: 8px 12px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 5px 0 0 5px;
+  outline: none;
+}
+
+#search-button {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-left: none;
+  background-color: #007BFF;
+  color: white;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+}
+
+#search-button:hover {
+  background-color: #28a745;
+}
+
+
+/* --- CARDS --- */
+main {
+  flex: 1;
+  padding: 20px;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 colunas no PC */
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Responsividade dos cards */
+@media (max-width: 1024px) {
+  .cards-container {
+    grid-template-columns: repeat(3, 1fr); /* Tablet */
+  }
+}
+
+@media (max-width: 768px) {
+  .cards-container {
+    grid-template-columns: repeat(2, 1fr); /* Celular */
+  }
+}
+
+@media (max-width: 480px) {
+  .cards-container {
+    grid-template-columns: 1fr; /* Celular pequeno */
+  }
+}
+
+.card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.1); /* vidro transparente */
+  backdrop-filter: blur(4px);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  color: yellow;
+}
+
+.card p {
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
+
+.card button {
+  padding: 8px 15px;
+  background: #0056b3;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+  background-color: #28a745; /* nova cor quando hover */
+  color: #fff; /* você pode mudar a cor do texto também se quiser */
+}
+
+.card button:hover {
+  background: #003f80;
+  
+}
+
+
+/* --- FOOTER --- */
+footer {
+  color: rgb(173, 20, 20);
+  text-align: center;
+  padding: 15px;
+}
+
+footer img {
+  margin-top: 10px;
+  width: 100%;
+  max-height: 150px;
+  object-fit: cover;
+}
+
+/* --- REDES SOCIAIS --- */
+.social-icons {
+  margin: 10px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icons a {
+  font-size: 28px;
+  color: white;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+}
+
+/* Cores das redes sociais */
+.social-icons a:nth-child(1) { color: #1877f2; } /* Facebook */
+.social-icons a:nth-child(2) { color: #25d366; } /* WhatsApp */
+.social-icons a:nth-child(3) { color: #ff0000; } /* YouTube */
+.social-icons a:nth-child(4) { color: #e1306c; } /* Instagram */

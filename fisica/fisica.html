@@ -1,0 +1,338 @@
+<!DOCTYPE html> 
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Física</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+   body {
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  /* Imagem de fundo responsiva */
+  background-image: url("../fundo1.png");   /* coloque o nome/caminho da sua imagem */
+  background-size: cover;               /* cobre toda a tela */
+  background-position: center;          /* centraliza */
+  background-repeat: no-repeat;         /* não repete */
+  background-attachment: fixed;         /* fundo fixo mesmo rolando */
+}
+    h1 {
+      text-align: center;
+    }
+   .livros-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* colunas flexíveis */
+  gap: 15px;
+  justify-content: center;
+}
+
+.livro {
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.livro a {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 10px;
+  background: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+   background-color: #28a748ff; /* nova cor quando hover */
+  color: #fff; /* você pode mudar a cor do texto também se quiser */
+}
+
+.livro a:hover {
+  background: #0056b3;
+}
+.menu-botoes {
+  display: flex;
+  flex-wrap: wrap;        /* permite quebrar linha no celular */
+  gap: 15px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.menu-botoes a {
+  background: #0056b3;
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+   background-color: #a76528ff; /* nova cor quando hover */
+  color: #fff; /* você pode mudar a cor do texto também se quiser */
+}
+
+.menu-botoes a:hover {
+  background: #003f80;
+  transform: translateY(-3px);
+}
+
+/* Responsivo: no celular os botões ocupam toda a largura */
+@media (max-width: 768px) {
+  .menu-botoes {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-botoes a {
+    width: 80%;
+    text-align: center;
+  }
+}
+
+
+footer {
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+footer img {
+  margin-top: 10px;
+  width: 100%;
+  max-height: 150px;
+  object-fit: cover;
+}
+/*hhhhhhhhh*/
+.social-icons {
+  margin: 10px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icons a {
+  font-size: 28px;
+  color: white;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+}
+
+/* Cores personalizadas de cada rede */
+.social-icons a:nth-child(1) { color: #1877f2; } /* Facebook */
+.social-icons a:nth-child(2) { color: #25d366; } /* WhatsApp */
+.social-icons a:nth-child(3) { color: #ff0000; } /* YouTube */
+.social-icons a:nth-child(4) { color: #e1306c; } /* Instagram */
+
+
+  </style>
+</head>
+<body>
+
+<h1 style="color: green;">Física</h1>
+
+
+ <div class="livros-container">
+  <div class="livro">
+    <img src="images (1).jpeg" alt="Física 1" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, 8ª Classe texto</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-da-8a-Classe-Texto-Editores-%E2%80%93-Mocambique-2009-Livro-em-PDF-MozEstuda.com_.pdf" download>Baixar</a>
+  </div>
+
+  <div class="livro">
+    <img src="images (1).png" alt="Física 2" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, Caderno 8ª Classe</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-8a-Classe-%E2%80%93-O-Meu-Caderno-de-Actividades-Mocambique-2021MozEstuda.com_.pdf" download>Baixar</a>
+  </div>
+
+  <div class="livro">
+    <img src="images (2).jpeg" alt="Física 3" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, Caderno 9ª Classe</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-9a-Classe-O-Meu-Caderno-de-Actividades-Mocambique-Livro-em-PDF-MozEstuda.com_.pdf" download>Baixar</a>
+  </div>
+
+
+
+  <div class="livro">
+    <img src="images (3).jpeg" alt="Física 5" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, 9ª Classe texto</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-9a-Classe-Texto-Editores-%E2%80%93-Mocambique-2011-Livro-em-PDF-MozEstuda.com-.pdf" download>Baixar</a>
+  </div>
+
+
+  <div class="livro">
+    <img src="images (3).png" alt="Física 6" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, Modulo 1</h3>
+     <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-9a-classe-Pesd-1%E2%81%B0-Ciclo-Mocambique-MozEstuda.com-2.pdf" download>Baixar</a>
+
+</div>
+
+  <div class="livro">
+    <img src="images (4).jpeg" alt="Física 7" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, Caderno 9ª Classe</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-%E2%80%93-Modulo-5-do-1o-Ciclo-PESD-%E2%80%93-Mocambique-2017-Mozestuda.com_.pdf" download>Baixar</a>
+  </div>
+
+
+  <div class="livro">
+    <img src="images (5).jpeg" alt="Física 8" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, 9ª Classe</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-da-9a-Classe-Saber-Fisica-Mocambique-Livro.pdf" download>Baixar</a>
+  </div>
+
+
+  <div class="livro">
+    <img src="images (6).jpeg" alt="Física 9" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, 9ª Classe texto</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-9a-Classe-Texto-Editores-%E2%80%93-Mocambique-2011-Livro-em-PDF-MozEstuda.com-.pdf" download>Baixar</a>
+  </div>
+
+  <div class="livro">
+    <img src="images (7).jpeg" alt="Física 10" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, Caderno 10ª Classe</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-10a-Classe-%E2%80%93-O-Meu-Caderno-de-Actividades-Mocambique-2021MozEstuda.com_.pdf" download>Baixar</a>
+  </div>
+
+
+  <div class="livro">
+    <img src="images (8).jpeg" alt="Física 11" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, 10ª Classe plural</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-da-10a-Classe-Plural-Editores-Mocambique-mozestuda.com_.pdf" download>Baixar</a>
+  </div>
+
+  <div class="livro">
+    <img src="images (9).jpeg" alt="Física 12" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, Programa 10ª Classe</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F08%2FFisica-da-10a-classe-PESD-2017-I-Ciclo-%E2%80%93-Mocambique-Livro-em-PDF.pdf" download>Baixar</a>
+  </div>
+
+
+
+ <div class="livro">
+    <img src="images (10).jpeg" alt="Física 1" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, 10ª Classe texto</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F08%2FFisica-da-10a-classe-Texto-Editores-Mocambique-2008-Livro-em-PDF-Mozestuda.com_.pdf" download>Baixar</a>
+  </div>
+
+
+  <div class="livro">
+    <img src="images (12).png" alt="Física 4" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, 10ª Classe (antigo)</h3>
+    <a href="Livro3.pdf" download>Baixar</a>
+  </div>
+
+
+
+
+
+  <div class="livro">
+    <img src="images (14).jpeg" alt="Física 7" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física</h3>
+    <a href="Livro3.pdf" download>Baixar</a>
+  </div>
+
+
+  <div class="livro">
+    <img src="images (15).jpeg" alt="Física 8" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, Modulo 10ª Classe</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F08%2FFisica-da-10a-classe-Material-de-Estudo-%E2%80%93-PESD-%E2%80%93-Mocambique-Livro-em-PDF.pdf" download>Baixar</a>
+  </div>
+
+
+  <div class="livro">
+    <img src="images (16).jpeg" alt="Física 9" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, 11ª Classe texto</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-da-11a-Classe-Texto-Editores-%E2%80%93-Mocambique-Livro-em-PDF-MozEstuda.com_.pdf" download>Baixar</a>
+  </div>
+
+
+
+  <div class="livro">
+    <img src="images (18).jpeg" alt="Física 11" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, Programa</h3>
+    <a href="Livro.pdf" download>Baixar</a>
+  </div>
+
+  <div class="livro">
+    <img src="images (19).jpeg" alt="Física 12" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, Caderno 8ª Classe</h3>
+    <a href="Livro.pdf" download>Baixar</a>
+  </div>
+
+
+
+   <div class="livro">
+    <img src="images (20).jpeg" alt="Física 7" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, 11ª Classe longman</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-da-11a-Classe-Pre-universitario-Longman-%E2%80%93-Mocambique-2010-Livro-em-PDF-MozEstuda.com_.pdf" download>Baixar</a>
+  </div>
+
+
+
+  <div class="livro">
+    <img src="images (22).jpeg" alt="Física 9" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, Caderno 11ª Classe</h3>
+    <a href="Livro.pdf" download>Baixar</a>
+  </div>
+
+  <div class="livro">
+    <img src="images (23).jpeg" alt="Física 10" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, 12ª Classe texto</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-da-12a-Classe-Texto-Editores-%E2%80%93-Mocambique-2010-Livro-em-PDF-MozEstuda.com-.pdf" download>Baixar</a>
+  </div>
+
+
+  <div class="livro">
+    <img src="images (24).jpeg" alt="Física 11" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, Caderno 12ª Classe </h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-12a-Classe-O-Meu-Caderno-de-Actividades-Mocambique-2021-Livro-em-PDF-MozEstuda.com_.pdf" download>Baixar</a>
+  </div>
+
+  <div class="livro">
+    <img src="images (25).jpeg" alt="Física 12" style="width:100%; height:auto; border-radius:5px;">
+    <h3 style="color: goldenrod;">Física, 12ª Classe longman</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-da-12a-Classe-Pre-universitario-Longman-%E2%80%93-Mocambique-Livro-em-PDF-MozEstuda.com_.pdf" download>Baixar</a>
+  </div>
+
+<div class="livro">
+    <h3 style="color: goldenrod;">Física, 12ª Classe plural</h3>
+    <a href="https://mozpdf.com/visualizacao/?file=https%3A%2F%2Fmozpdf.com%2Fwp-content%2Fuploads%2F2025%2F07%2FFisica-da-12a-Classe-Plural-Editores-%E2%80%93-Mocambique-Livro-em-PDF.pdf" download>Baixar</a>
+  </div>
+
+
+</div>
+<div class="menu-botoes">
+  <a href="../matematica/matematica.html">📐 Matemática</a>
+  <a href="../informatica/informatica.html">Informática</a>
+  <a href="../quimica/quimica.html">⚗️ Química</a>
+  <a href="../Exames/exames.html">📝 Exames</a>
+  <a href="../ingles/ingles.html">Inglês</a>
+</div>
+
+
+<!-- Botão para voltar à página inicial -->
+<div style="text-align:center; margin-top:20px;">
+  <a href="../index.html">
+    <button style="padding:10px 20px; background-color: green; color:white; border:none; border-radius:5px; cursor:pointer;">
+      Voltar à Página Inicial
+    </button>
+  </a>
+</div>
+
+ <footer>
+    <p>Entre em contato:</p>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/profile.php?id=61580413626638" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://wa.me/258845455593" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.youtube.com/@centroCACT-mu7dw" target="_blank"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.instagram.com/teu_usuario" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p>&copy; 2025 Centro Acadêmico de Ciências e Tecnologias. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>

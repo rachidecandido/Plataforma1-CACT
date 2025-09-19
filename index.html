@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centro Acadêmico de Ciências e Tecnologias</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins&display=swap" rel="stylesheet">
+  <style>
+    /* Estilo do input de pesquisa */
+    .search-container {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+    }
+
+    #search-input {
+      padding: 8px 12px;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+      outline: none;
+      font-size: 16px;
+    }
+
+    #search-input::placeholder {
+      color: #888;
+    }
+
+    #search-input-container {
+      position: relative;
+    }
+
+    #search-input + .fa-magnifying-glass {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #888;
+      pointer-events: none;
+    }
+
+    /* Estilo hover do botão "Ver mais" */
+    .card button {
+      padding: 8px 15px;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .card button:hover {
+      background-color: #28a745;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logotipo.png" alt="Logotipo">
+    <h1 style="font-family: 'Poppins', sans-serif; color: #0bdb88; text-align: center;">
+      Centro Acadêmico de Ciências e Tecnologias
+    </h1>
+
+    <div class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('show')">
+      ☰
+    </div>
+
+    <nav id="nav-menu">
+      <a href="matematica/matematica.html" style="font-family: 'Poppins', sans-serif; color: #790505;">Matemática</a>
+      <a href="fisica/fisica.html" style="font-family: 'Poppins', sans-serif; color: #790505;">Física</a>
+      <a href="quimica/quimica.html" style="font-family: 'Poppins', sans-serif; color: #790505;">Química</a>
+      <a href="ingles/ingles.html" style="font-family: 'Poppins', sans-serif; color: #790505;">Inglês</a>
+      <a href="informatica/informatica.html" style="font-family: 'Poppins', sans-serif; color: #790505;">Informática</a>
+    </nav>
+  </header>
+
+  <!-- Barra de pesquisa -->
+  <div class="search-container">
+    <input type="text" id="search-input" placeholder="Pesquisar materiais...">
+    <i class="fa-solid fa-magnifying-glass"></i>
+  </div>
+
+  <section class="intro" style="text-align: center; padding: 20px;">
+    <h1 style="color: blueviolet;">📜 Bem-vindo à plataforma de apoio do Centro Académico de Ciências e Tecnologias – CACT</h1>
+    <div class="caixa-mensagem">
+      <p style="color: blue;">
+        Este espaço foi criado para apoiar estudantes do <strong>Ensino Secundário (8ª à 12ª classe)</strong>, 
+        oferecendo <strong>materiais de estudo</strong>, <strong>livros digitais</strong> e recursos que ajudam na 
+        preparação dos conteúdos académicos: resolução de trabalhos, preparação para exames nacionais 
+        e de admissão.  
+        <br><br>
+        Aqui vais encontrar: <em>livros, resumos, exercícios práticos</em> e conteúdos que vão 
+        facilitar o teu aprendizado e crescimento académico.
+      </p>
+    </div>
+  </section>
+
+  <main>
+    <div class="cards-container">
+
+      <div class="card" data-title="Livros">
+        <a href="livros1/livros.html" class="card-link" style="text-decoration: none; color: inherit;">
+          <h2>📚 Livros</h2>
+          <p>Ensino 8ª - 12ª classe</p>
+          <button>Ver mais</button>
+        </a>
+      </div>
+
+      <div class="card" data-title="Exames">
+        <a href="Exames/exames.html" class="card-link" style="text-decoration: none; color: inherit;">
+          <h2>📝 Exames</h2>
+          <p>6ª, 9ª, 10ª, 12ª classes</p>
+          <button>Ver mais</button>
+        </a>
+      </div>
+
+      <div class="card" data-title="Exames de Admissão">
+        <a href="Exames de admissao/admissao.html" class="card-link" style="text-decoration: none; color: inherit;">
+          <h2>📘 Exames de Admissão</h2>
+          <p>UP, UEM, ITP, IFP</p>
+          <button>Ver mais</button>
+        </a>
+      </div>
+
+      <div class="card" data-title="Guias de Correção">
+        <a href="correcao.html" class="card-link" style="text-decoration: none; color: inherit;">
+          <h2>✍️ Guias de Correção</h2>
+          <p>Exames corrigidos</p>
+          <button>Ver mais</button>
+        </a>
+      </div>
+
+      <div class="card" data-title="Programas">
+        <a href="programas/programas.html" class="card-link" style="text-decoration: none; color: inherit;">
+          <h2>📂 Programas</h2>
+          <p>Ensino 8ª - 12ª classe</p>
+          <button>Ver mais</button>
+        </a>
+      </div>
+
+      <div class="card" data-title="Diversos">
+        <a href="https://mozpdf.com/classes/" class="card-link" style="text-decoration: none; color: inherit;">
+          <h2>📄 Diversos</h2>
+          <p>Materiais adicionais</p>
+          <button>Ver mais</button>
+        </a>
+      </div>
+
+      <div class="card" data-title="Livros Universitarios">
+        <a href="universitario/iniversitario.html" class="card-link" style="text-decoration: none; color: inherit;">
+          <h2>📂 Liv. Universitarios</h2>
+          <p>diversas áreas</p>
+          <button>Ver mais</button>
+        </a>
+      </div>
+
+      
+    <div class="card">
+      <a href="programas/programas.html" class="card-link" style="text-decoration: none; color: inherit;">
+        <h2>📂 Programas</h2>
+        <p>Ensino 8ª - 12ª classe</p>
+        <button>Ver mais</button>
+      </a>
+    </div>
+
+  
+
+ <div class="card">
+      <a href="instituto/instituto.html" class="card-link" style="text-decoration: none; color: inherit;">
+        <h2>📂 Liv. Institutos</h2>
+        <p>diversas areas</p>
+        <button>Ver mais</button>
+      </a>
+    </div>
+
+     <div class="card">
+      <a href="trimestral/trimestral.html" class="card-link" style="text-decoration: none; color: inherit;">
+        <h2>📂 Av.Trimestral</h2>
+        <p>Ensino 8ª - 12ª classe</p>
+        <button>Ver mais</button>
+      </a>
+    </div>
+     <div class="card">
+      <a href="professor/professor.html" class="card-link" style="text-decoration: none; color: inherit;">
+        <h2>📂 Man. do Professor</h2>
+        <p>Ensino 8ª - 12ª classe</p>
+        <button>Ver mais</button>
+      </a>
+    </div>
+     <div class="card">
+      <a href="basico/basico.html" class="card-link" style="text-decoration: none; color: inherit;">
+        <h2>📂 Ens. Basico</h2>
+        <p>Ensino 1ª - 6ª classe</p>
+        <button>Ver mais</button>
+      </a>
+    </div>
+     <div class="card">
+      <a href="islamicos/islamico.html" class="card-link" style="text-decoration: none; color: inherit;">
+        <h2>📂 Man. Islamicos</h2>
+        <p> Diversos</p>
+        <button>Ver mais</button>
+      </a>
+    </div>
+     <div class="card">
+      <a href="programas/programas.html" class="card-link" style="text-decoration: none; color: inherit;">
+        <h2>📂 Livros do CACT</h2>
+        <p>Diversos</p>
+        <button>Ver mais</button>
+      </a>
+    </div>
+      <!-- Adicione os outros cards aqui com data-title correspondente -->
+    </div>
+  </main>
+
+  <footer>
+    <p style="color: wheat;">Entre em contato:</p>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/profile.php?id=61580413626638" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://wa.me/258845455593" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.youtube.com/@centroCACT-mu7dw" target="_blank"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.instagram.com/teu_usuario" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p style="color: white;">&copy; 2025 Centro Acadêmico de Ciências e Tecnologias. Todos os direitos reservados.</p>
+    <p style="color: indianred;">por RICHARD/845455593</p>
+  </footer>
+
+  <!-- Script JS para pesquisa -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('search-input');
+      const cards = document.querySelectorAll('.card');
+
+      searchInput.addEventListener('input', function() {
+        const query = this.value.toLowerCase();
+
+        cards.forEach(card => {
+          const title = card.getAttribute('data-title').toLowerCase();
+          if(title.includes(query)) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
